@@ -10,9 +10,9 @@
       "self-hosted",
       "notes"
     ],
-    "stars": 24434,
+    "stars": 24448,
     "language": null,
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "The plugin ecosystem, not the app itself — great for extending Obsidian."
@@ -27,7 +27,7 @@
     "tags": [
       "no-code"
     ],
-    "stars": 138296,
+    "stars": 138338,
     "language": "TypeScript",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-01",
@@ -45,9 +45,9 @@
       "cli",
       "self-hosted"
     ],
-    "stars": 191829,
+    "stars": 191934,
     "language": "Go",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "The easiest on-ramp to running open models on your own machine."
@@ -62,7 +62,7 @@
     "tags": [
       "cli"
     ],
-    "stars": 24828,
+    "stars": 24833,
     "language": "Go",
     "last_commit": "2026-11-30",
     "added_at": "2026-08-01",
@@ -79,7 +79,7 @@
     "tags": [
       "beginner-friendly"
     ],
-    "stars": 26852,
+    "stars": 26880,
     "language": "Jupyter Notebook",
     "last_commit": "2024-08-18",
     "added_at": "2026-08-01",
@@ -96,7 +96,7 @@
     "tags": [
       "self-hosted"
     ],
-    "stars": 20889,
+    "stars": 20898,
     "language": "TypeScript",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-01",
@@ -113,7 +113,7 @@
     "tags": [],
     "stars": 7918,
     "language": "TypeScript",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "Browse this before building your own — someone likely made it."
@@ -126,7 +126,7 @@
     "description": "Beautifully designed components built with Radix and Tailwind.",
     "category": "design",
     "tags": [],
-    "stars": 131947,
+    "stars": 132045,
     "language": "TypeScript",
     "last_commit": "2026-12-29",
     "added_at": "2026-08-01",
@@ -141,9 +141,9 @@
     "description": "State-of-the-art ML models for text, vision, and audio.",
     "category": "ai",
     "tags": [],
-    "stars": 170499,
+    "stars": 170510,
     "language": "Python",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "The default starting point for almost any pretrained model."
@@ -158,7 +158,7 @@
     "tags": [
       "cli"
     ],
-    "stars": 85114,
+    "stars": 85130,
     "language": "Go",
     "last_commit": "2026-12-27",
     "added_at": "2026-08-01",
@@ -175,7 +175,7 @@
     "tags": [
       "beginner-friendly"
     ],
-    "stars": 214116,
+    "stars": 214131,
     "language": "HTML",
     "last_commit": "2026-12-09",
     "added_at": "2026-08-01",
@@ -192,9 +192,9 @@
     "tags": [
       "self-hosted"
     ],
-    "stars": 124720,
+    "stars": 124821,
     "language": "TypeScript",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "The closest thing to Google Photos you can run on your own NAS."
@@ -207,7 +207,7 @@
     "description": "Open source AirDrop alternative, cross-platform.",
     "category": "productivity",
     "tags": [],
-    "stars": 107147,
+    "stars": 107365,
     "language": "Dart",
     "last_commit": "2026-12-25",
     "added_at": "2026-08-01",
@@ -224,9 +224,9 @@
     "tags": [
       "self-hosted"
     ],
-    "stars": 63907,
+    "stars": 63941,
     "language": "Clojure",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-01",
     "archived": false,
     "editor_note": "A genuinely usable open-source Figma alternative, not a toy."
@@ -239,7 +239,7 @@
     "description": "Make websites accessible for AI agents.",
     "category": "ai",
     "tags": [],
-    "stars": 124636,
+    "stars": 124692,
     "language": "Python",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-01",
@@ -254,9 +254,9 @@
     "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
     "category": "ai",
     "tags": [],
-    "stars": 181774,
+    "stars": 181836,
     "language": "MDX",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -269,9 +269,9 @@
     "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
     "category": "ai",
     "tags": [],
-    "stars": 110723,
+    "stars": 110778,
     "language": "Jupyter Notebook",
-    "last_commit": "2026-12-28",
+    "last_commit": "2026-12-29",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -284,7 +284,7 @@
     "description": "Vane is an AI-powered answering engine.",
     "category": "ai",
     "tags": [],
-    "stars": 38713,
+    "stars": 38728,
     "language": "TypeScript",
     "last_commit": "2026-12-01",
     "added_at": "2026-08-02",
@@ -299,9 +299,9 @@
     "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
     "category": "ai",
     "tags": [],
-    "stars": 22303,
+    "stars": 22294,
     "language": "Python",
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-29",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -314,9 +314,9 @@
     "description": "Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech, and multimodal models on cloud, on-prem, or your laptop — all through one unified, production-ready inference API.",
     "category": "ai",
     "tags": [],
-    "stars": 9757,
+    "stars": 9758,
     "language": "Python",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -344,7 +344,7 @@
     "description": "Chronos: Pretrained Models for Time Series Forecasting",
     "category": "ai",
     "tags": [],
-    "stars": 6645,
+    "stars": 6653,
     "language": "Python",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-02",
@@ -359,7 +359,7 @@
     "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
     "category": "ai",
     "tags": [],
-    "stars": 6308,
+    "stars": 6312,
     "language": "Jupyter Notebook",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-02",
@@ -374,9 +374,9 @@
     "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
     "category": "ai",
     "tags": [],
-    "stars": 5176,
+    "stars": 5184,
     "language": "Python",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -389,7 +389,7 @@
     "description": "大厂发布的AI落地实践、顶尖实验室的最新论文、工业界的真实踩坑记录",
     "category": "ai",
     "tags": [],
-    "stars": 3718,
+    "stars": 3719,
     "language": null,
     "last_commit": "2026-06-09",
     "added_at": "2026-08-02",
@@ -404,7 +404,7 @@
     "description": "AI system design guide for engineers building production AI systems and evals.",
     "category": "ai",
     "tags": [],
-    "stars": 5165,
+    "stars": 5174,
     "language": null,
     "last_commit": "2026-12-22",
     "added_at": "2026-08-02",
@@ -434,9 +434,9 @@
     "description": "Unified multimodal backend for AI data apps",
     "category": "ai",
     "tags": [],
-    "stars": 1684,
+    "stars": 1685,
     "language": "Python",
-    "last_commit": "2026-12-29",
+    "last_commit": "2026-12-30",
     "added_at": "2026-08-02",
     "archived": false,
     "editor_note": "Fastest fuzzy finder for terminal file search, once you use it ctrl+r feels broken."
@@ -449,7 +449,7 @@
     "description": "🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly.",
     "category": "ai",
     "tags": [],
-    "stars": 2123,
+    "stars": 2129,
     "language": null,
     "last_commit": "2026-06-10",
     "added_at": "2026-08-02",
@@ -464,7 +464,7 @@
     "description": "Curating Top Open Source Apps for Homelab Enthusiasts",
     "category": "selfhosted",
     "tags": [],
-    "stars": 2661,
+    "stars": 2662,
     "language": "TypeScript",
     "last_commit": "2026-12-28",
     "added_at": "2026-08-02",
